@@ -15,7 +15,7 @@ set(COMMON_COMPILE_FLAGS
 
 # Build the library sgemm
 
-# TODO: Build the sgemm library from previous lab 
+# TODO: Build the sgemm library from previous lab
 
 # Run the CMakeLists.txt in the external/onnx subdirectory to build the onnx library
 add_subdirectory(external/onnx)
