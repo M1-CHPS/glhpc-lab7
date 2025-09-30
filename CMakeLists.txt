@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.15)
-project(sgemm VERSION 1.0.0 LANGUAGES C)
+project(infer VERSION 1.0.0 LANGUAGES C)
 set(CMAKE_MODULE_PATH ${PROJECT_SOURCE_DIR}/CMakeModules)
 
 
